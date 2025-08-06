@@ -1,0 +1,310 @@
+/* Binoria.org inspired style.css for Darul Ifta site clone */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Open Sans', 'Roboto', Arial, sans-serif;
+  background: #f6f6f6;
+  color: #2f3c41;
+  margin: 0;
+  padding: 0;
+}
+
+#wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #c69769 0%, #f6f6f6 80%);
+}
+
+#header {
+  background: #a5a4a4;
+  color: #fff;
+  padding: 0;
+  box-shadow: 0 2px 8px #0002;
+}
+
+.header-holder, .footer-holder {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.header-area {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0 0 0;
+}
+.logo img {
+  border-radius: 16px;
+  border: 4px solid #f6f6f6;
+  background: #fff;
+  transition: transform 0.2s;
+}
+.logo img:hover {
+  transform: scale(1.04) rotate(-3deg);
+}
+
+ul#menu-main-nav {
+  display: flex;
+  list-style: none;
+  margin: 0 0 0 12px;
+  padding: 0;
+  gap: 32px;
+}
+ul#menu-main-nav > li {
+  position: relative;
+}
+ul#menu-main-nav > li > a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 12px 18px;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  transition: background 0.2s, color 0.2s;
+}
+ul#menu-main-nav > li > a:hover,
+ul#menu-main-nav > li.current-menu-item > a {
+  background: #c69769;
+  color: #fff;
+}
+
+.navi-description {
+  display: block;
+  font-size: 0.8em;
+  color: #ebc495;
+  font-weight: normal;
+}
+
+/* Dropdown */
+ul#menu-main-nav .sub-menu {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: #cca88d;
+  box-shadow: 0 8px 32px #9c7b754d;
+  border-radius: 0 0 12px 12px;
+  z-index: 999;
+  min-width: 220px;
+}
+ul#menu-main-nav li:hover > .sub-menu {
+  display: block;
+}
+ul#menu-main-nav .sub-menu li a {
+  color: #2f3c41;
+  padding: 10px 22px;
+  background: none;
+  border-radius: 0;
+  font-size: 1rem;
+}
+ul#menu-main-nav .sub-menu li a:hover {
+  background: #c5c7c8;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+.slider {
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    background: white;
+    border-radius: 10%;
+}
+
+.slides {
+    position: relative;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+}
+
+.dots {
+    text-align: center;
+    padding: 15px;
+    background: white;
+}
+
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.active, .dot:hover {
+    background-color: #717171;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
+}
+
+
+#main {
+  background: #fff;
+  margin: 0 auto;
+
+  box-shadow: 0 2px 24px #c5c7c84d;
+  border-radius: 12px;
+  max-width: 1280px;
+  margin-bottom: 32px;
+}
+
+h2 {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-weight: 700;
+  color: #95544a;
+  font-size: 2rem;
+  margin-top: 32px;
+  margin-bottom: 18px;
+}
+
+.main-area {
+  padding-bottom: 48px;
+}
+
+.one_fourth,.one_fourth_last {
+  width: 22%;
+  display: inline-block;
+  margin: 1.5%;
+  vertical-align: top;
+}
+.one_fourth_last {
+  margin-right: 0;
+}
+.modern_img_frame {
+  background: #f6f6f6;
+  border-radius: 7px;
+  box-shadow: 0 2px 16px #e0c7b688;
+  padding: 12px;
+  text-align: center;
+  min-height: 110px;
+}
+.attachment-fadeIn img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  background: #ebc495;
+}
+
+.clear {
+  clear: both;
+}
+
+#footer {
+  width: 100vw;
+  background: #2f3c41;
+  color: #fff;
+  font-size: 0.96rem;
+  border-top: 6px solid #cca88d;
+  margin-top: 56px;
+  padding: 40px 0 16px 0;
+}
+.footer-holder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-holder > div {
+  flex: 1 1 200px;
+  min-width: 200px;
+  margin-bottom: 36px;
+}
+#footer h3 {
+  color: #cca88d;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+#footer a {
+  color: #ebc495;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+#footer a:hover {
+  color: #4cac72;
+}
+#footer_bottom {
+  background: #cca88d;
+  color: #2f3c41;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 0 0 10px 10px;
+}
+#footer_bottom ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 18px;
+}
+#footer_bottom li {
+  display: inline;
+}
+#footer_bottom a {
+  color: #95544a;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+#footer_bottom a:hover {
+  color: #4cac72;
+}
+
+@media (max-width: 900px) {
+  .header-area {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px 0 0 0;
+  }
+  #main, .header-holder, .footer-holder {
+    padding: 0 8px;
+  }
+}
+@media (max-width: 700px) {
+  .main-holder, .header-holder, .footer-holder {
+    padding: 0 3vw;
+  }
+  #main {
+    padding: 16px 2vw;
+  }
+  .footer-holder {
+    flex-direction: column;
+    gap: 0;
+  }
+  .one_fourth,.one_fourth_last {
+    display: block;
+    width: 98%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
